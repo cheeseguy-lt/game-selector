@@ -3,12 +3,17 @@ let buttons = [
   {
     name: "CREATE A TOWER GAME",
     url: "https://cheeseguy-lt.github.io/create-a-tower-game/",
-    y: 300
+    y: 280
   },
   {
     name: "PET CAT SIMULATOR",
     url: "https://cheeseguy-lt.github.io/pet-cat-simulator/",
-    y: 410
+    y: 390
+  },
+  {
+    name: "PAINTING SOFTWARE",
+    url: "https://cheeseguy-lt.github.io/painting-software/",
+    y: 500
   }
 ];
 
